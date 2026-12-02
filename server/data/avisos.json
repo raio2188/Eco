@@ -1,0 +1,8 @@
+[
+  { "id": "reuniao", "titulo": "Reunião de pais e mestres", "categoria": "Reuniões", "urgente": false, "data": "2026-10-12", "texto": "Nossa reunião acontecerá em 16/11/2026, às 19h, no auditório da escola. Um momento para conversar sobre a aprendizagem e fortalecer nossa parceria. Contamos com sua presença!" },
+  { "id": "horario", "titulo": "Alteração de horário", "categoria": "Geral", "urgente": true, "data": "2026-10-12", "texto": "Na segunda-feira, 19/10/2026, as aulas começarão às 07h30 devido à formação da equipe pedagógica. Organize-se para o novo horário." },
+  { "id": "prova", "titulo": "Prova de Matemática", "categoria": "Acadêmicos", "urgente": false, "data": "2026-10-10", "texto": "A prova será realizada em 14/10/2026 e abordará os capítulos 3 e 4. Revise as atividades e converse com o professor se tiver dúvidas." },
+  { "id": "feira", "titulo": "Feira de Ciências", "categoria": "Eventos", "urgente": false, "data": "2026-10-09", "texto": "Prepare sua curiosidade! A Feira de Ciências acontecerá em 11/11/2026, das 9h às 16h. Venha conhecer os projetos das nossas turmas." },
+  { "id": "dados", "titulo": "Comunicado geral", "categoria": "Geral", "urgente": false, "data": "2026-10-08", "texto": "Mantenha seus dados e os contatos dos responsáveis atualizados na secretaria. Assim, nossa comunicação fica sempre em dia." },
+  { "id": "leitura", "titulo": "Projeto de leitura", "categoria": "Acadêmicos", "urgente": false, "data": "2026-10-07", "texto": "Nosso projeto de leitura começa em 09/11/2026. Escolha seu próximo livro e embarque nessa descoberta. Mais informações com o professor de Português." }
+]

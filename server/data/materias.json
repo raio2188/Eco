@@ -1,0 +1,10 @@
+[
+  { "id": "matematica", "nome": "Matemática", "professor": "Bruno Fontes", "cor": "blue", "icone": "calculator" },
+  { "id": "geografia", "nome": "Geografia", "professor": "Camila Alves", "cor": "green", "icone": "globe" },
+  { "id": "historia", "nome": "História", "professor": "Rafael Lima", "cor": "orange", "icone": "landmark" },
+  { "id": "ingles", "nome": "Inglês", "professor": "Julia Costa", "cor": "purple", "icone": "languages" },
+  { "id": "biologia", "nome": "Biologia", "professor": "Marina Rocha", "cor": "green", "icone": "leaf" },
+  { "id": "fisica", "nome": "Física", "professor": "Lucas Martins", "cor": "blue", "icone": "atom" },
+  { "id": "portugues", "nome": "Português", "professor": "Helena Souza", "cor": "pink", "icone": "book" },
+  { "id": "quimica", "nome": "Química", "professor": "Diego Nunes", "cor": "purple", "icone": "flask" }
+]

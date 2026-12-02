@@ -1,0 +1,1 @@
+{"name":"eco-server","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"tsx watch src/index.ts","build":"tsc","start":"node dist/index.js","test":"tsx --test src/app.test.ts"},"dependencies":{"express":"^5.1.0"},"devDependencies":{"@types/express":"^5.0.5","@types/node":"^24.10.0","typescript":"^5.9.3","tsx":"^4.20.6"}}

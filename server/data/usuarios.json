@@ -1,0 +1,4 @@
+[
+  { "id": "ana", "nome": "Ana Oliveira", "turma": "8º ano · Turma A", "materiaIds": ["matematica", "geografia", "historia", "ingles", "biologia", "fisica", "portugues", "quimica"] },
+  { "id": "pedro", "nome": "Pedro Santos", "turma": "8º ano · Turma B", "materiaIds": ["matematica", "geografia", "historia", "ingles", "biologia", "fisica", "portugues", "quimica"] }
+]
